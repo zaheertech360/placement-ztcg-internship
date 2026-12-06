@@ -1,0 +1,13 @@
+title = "Placement Internship Secret Scanning"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-bearer-token"
+description = "Detect hardcoded bearer tokens"
+regex = '''(?i)bearer\s+([A-Za-z0-9._~+/=-]{20,})'''
+secretGroup = 1
+keywords = ["bearer"]
+
+
